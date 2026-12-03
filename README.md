@@ -1,2 +1,4 @@
 # Janela-de-Johari
 🪞✨ Este projeto apresenta a **Janela de Johari**, uma ferramenta de autoconhecimento que ajuda a compreender melhor nossa personalidade, comportamentos e a forma como somos percebidos pelas outras pessoas. Por meio de quatro áreas — Aberto, Ponto Cego, Oculto e Desconhecido —, a atividade proporciona uma reflexão sobre nossas características, fortalezas e aspectos que podemos desenvolver.
+
+<img src="./janela-de-johari" alt="Janela de Johari de Gabriel">
